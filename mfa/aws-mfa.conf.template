@@ -7,4 +7,4 @@ OUTPUT=json                     # output of the profile to be set
 DURATION=$((60*60*24))          # session time = 1 day
 
 # arn of the mfa device
-AWS_SERIAL_NUMBER=arn:aws:iam::{AWS ACCOUNT ID}:mfa/{USER NAME}
+AWS_SERIAL_NUMBER=arn:aws:iam::{AWS ACCOUNT ID}:mfa/{MFA NAME}
